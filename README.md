@@ -3,7 +3,7 @@
 ## AIM
 To create a Portfolio using HTML and CSS.
 
-## ALGORITHM
+## ALGORITHM 
 ### STEP 1
 Create an HTML file (index.html)
 
